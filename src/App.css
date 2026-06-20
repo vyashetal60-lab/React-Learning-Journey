@@ -1,49 +1,73 @@
 body {
-  font-family: Arial, sans-serif;
-  background: #f2f2f2;
   margin: 0;
-  padding: 0;
+  font-family: Arial, sans-serif;
 }
 
-.container {
+.navbar {
+  background: #2563eb;
+  padding: 15px;
   display: flex;
-  justify-content: center;
   gap: 20px;
-  padding: 30px;
-  flex-wrap: wrap;
 }
 
-.form-box {
-  width: 320px;
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a.active {
+  color: yellow;
+  font-weight: bold;
+}
+
+.page {
   padding: 20px;
-  background: white;
+}
+
+.banner {
+  background: #dbeafe;
+  padding: 25px;
   border-radius: 10px;
-  box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+  margin-top: 20px;
 }
 
-h2 {
-  text-align: center;
-  color: #333;
-}
-
-input {
-  width: 100%;
-  padding: 10px;
-  margin: 8px 0;
+.card {
   border: 1px solid #ccc;
-  border-radius: 5px;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+.footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 350px;
+}
+
+input,
+button {
+  padding: 10px;
 }
 
 button {
-  width: 100%;
-  padding: 10px;
-  background: royalblue;
-  color: white;
-  border: none;
-  border-radius: 5px;
   cursor: pointer;
 }
 
-button:hover {
-  background: darkblue;
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  form {
+    width: 100%;
+  }
 }

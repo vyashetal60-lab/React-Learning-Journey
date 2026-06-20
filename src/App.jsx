@@ -1,13 +1,31 @@
-import Login from "./components/Login";
-import Register from "./components/Register";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Register from "./pages/Register";
+import StudentList from "./pages/StudentList";
+import Contact from "./pages/Contact";
+
 import "./App.css";
 
 function App() {
   return (
-    <div className="container">
-      <Login />
-      <Register />
-    </div>
+    <BrowserRouter>
+      <Navbar />
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/register" element={<Register />} />
+        <Route path="/students" element={<StudentList />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
+
+      <Footer />
+    </BrowserRouter>
   );
 }
 
